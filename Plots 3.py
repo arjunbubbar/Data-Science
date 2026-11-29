@@ -11,7 +11,7 @@ import pandas as pd
 
 import numpy as np
 
-salarydf = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/Salary.csv')
+salarydf = pd.read_csv ('data/Salary.csv')
 
 
 plt.subplot (2,3,2)

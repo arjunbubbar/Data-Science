@@ -1,6 +1,6 @@
 import pandas as pd
 
-irisdf = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/iris.csv')
+irisdf = pd.read_csv ('data/iris.csv')
 
 print (irisdf.agg ({'petal_length':['min','max'],'petal_width':['min','max']}))
 

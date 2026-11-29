@@ -19,7 +19,7 @@ print (people.index)
 
 # Read csv
 
-titanicdf = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/titanic.csv')
+titanicdf = pd.read_csv ('data/titanic.csv')
 
 print (titanicdf)
 

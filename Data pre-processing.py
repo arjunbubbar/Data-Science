@@ -2,7 +2,7 @@ import pandas as pd
 
 from sklearn.impute import SimpleImputer
 
-data = pd.read_csv ("/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/Data.csv")
+data = pd.read_csv ("data/Data.csv")
 
 data.info ()
 

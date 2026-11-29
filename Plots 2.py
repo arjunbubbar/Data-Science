@@ -2,7 +2,7 @@ import matplotlib.pyplot as plt
 
 import pandas as pd
 
-titanicdf = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/titanic.csv')
+titanicdf = pd.read_csv ('data/titanic.csv')
 
 pclass = titanicdf.groupby ('Pclass')['Pclass'].count()
 
@@ -30,7 +30,7 @@ plt.show ()
 
 
 
-irisdf = pd.read_csv ('/Users/arjunbubbar/Desktop/Jetlearn/Data Science/Datasets/iris.csv')
+irisdf = pd.read_csv ('data/iris.csv')
 
 species = irisdf.groupby ('species')['species'].count()
 
